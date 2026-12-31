@@ -85,23 +85,9 @@ Live preview, a gap buffer for the text, and an interface that draws itself. It 
 <sub>C3 · Raylib</sub>
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Krupanjac/family-feud"><img src="images/porodicni-duel.jpg" alt="A Serbian Family Feud board asking for a reason why someone is late for work"></a>
-<h3>Family Feud → <a href="https://github.com/Krupanjac/family-feud">Породични дуел</a></h3>
-Made for events at my faculty. The question on the board: name a reason someone is late for work.
-<br><br>
-<sub>Python · Pygame</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Krupanjac/xor-neural-network-in-c"><img src="images/xor.jpg" alt="A hand-drawn diagram of a neural network that computes XOR from OR, NAND and AND"></a>
-<h3>A neural network → <a href="https://github.com/Krupanjac/xor-neural-network-in-c">XOR in plain C</a></h3>
-No libraries, just enough neurons to learn XOR. It grew out of a <a href="https://github.com/Krupanjac/perceptron-in-c">single perceptron</a>.
-<br><br>
-<sub>C</sub>
-</td>
-</tr>
 </table>
+
+A neural network, too: [XOR in plain C](https://github.com/Krupanjac/xor-neural-network-in-c), with no libraries, grown out of a [single perceptron](https://github.com/Krupanjac/perceptron-in-c).
 
 Still early: [counter-strike-cpp](https://github.com/Krupanjac/counter-strike-cpp), a new engine that so far has the original player movement, ported from the Half-Life SDK, and a map loader. And one thing I made because I needed it: [ai-usage](https://github.com/Krupanjac/ai-usage), a Mac menu bar app that shows how much of your Claude Code and Codex limits is left.
 
