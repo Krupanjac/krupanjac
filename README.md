@@ -1,5 +1,5 @@
 <p>
-<a href="https://krupanjac.dev/en?ref=discord">
+<a href="https://krupanjac.dev/en?ref=github">
 <picture>
 <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="images/hero-dark-still.jpg">
 <source media="(prefers-reduced-motion: reduce)" srcset="images/hero-light-still.jpg">
@@ -13,7 +13,7 @@ When I like something, I rebuild it to find out how it works. In 2018 that was S
 
 I'm a software engineer from Serbia, and I study at the School of Electrical Engineering in Belgrade. Rendering is the part I like best: terrain, canvases, anything that has to be on screen within 16.7 ms. The mountains above come from a shader in my portfolio.
 
-**[krupanjac.dev](https://krupanjac.dev/en?ref=discord)** · **[LinkedIn](https://linkedin.com/in/arsendjurdjev)**
+**[krupanjac.dev](https://krupanjac.dev/en?ref=github)** · **[LinkedIn](https://linkedin.com/in/arsendjurdjev)**
 
 ## Wonder
 
